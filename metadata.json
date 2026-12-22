@@ -1,0 +1,6 @@
+{
+  "name": "Euclid Desk",
+  "description": "Interactive elementary geometry math problem generator with to-scale diagrams, step-by-step hints, and printable classroom worksheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
